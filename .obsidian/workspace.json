@@ -1,0 +1,207 @@
+{
+  "main": {
+    "id": "1a6c344b666bc32d",
+    "type": "split",
+    "children": [
+      {
+        "id": "d2be85b19d77f853",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dc6c0c56186d725d",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "efcaa490404b39c4",
+    "type": "split",
+    "children": [
+      {
+        "id": "4a58c28bb4e4dbcd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "23526d5cb0a9d477",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "05a709939eedf9c8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7cdd430968ee89d2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "17ee64e62404c1b8",
+    "type": "split",
+    "children": [
+      {
+        "id": "9808c5f5f192d614",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8d0a43ba7afd19b9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "525c809cec88c6f5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "6db8a69afacd65e6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b951dcb75690a647",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c11b7ff3af174c17",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "dc6c0c56186d725d",
+  "lastOpenFiles": [
+    "README.md",
+    "OCI™ A-21C Databank/The Eradike Eclipse Premises.md",
+    "OCI™ A-21C Databank/Characters.md",
+    "Extra/Drone's Code.md",
+    "OCI™ Alan's Personal Databank/README.md",
+    "Extra",
+    "OCI™ A-21C Databank/Characters/Drone.md",
+    "OCI™ A-21C Databank/Characters/Photo booth.md",
+    "OCI™ A-21C Databank/The City and Its company/History of Itty Industries.md",
+    "OCI™ A-21C Databank/The City and Its company/Bentley's Laws.md",
+    "OCI™ A-21C Databank/Entry/Entry One.md",
+    "Databank (OCI™)/Entry/Entry.md",
+    "Entry.md",
+    "(Entry.md",
+    "Databank (OCI™)/The City and Its company/Untitled.md",
+    "OCI™ A-21C Databank/The City and Its company",
+    "OCI™ A-21C Databank/Entry",
+    "OCI™ A-21C Databank/Characters",
+    "OCI™ A-21C Databank",
+    "Welcome.md"
+  ]
+}
